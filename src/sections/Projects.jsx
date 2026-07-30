@@ -6,8 +6,8 @@ const projects = [
     description:
       "A premium meat subscription and e-commerce platform where customers can explore chef-curated boxes, manage flexible plans, and order ethically sourced meat for delivery.",
     image: "/projects/project1.png",
-    tags: ["Next.js", "TypeScript", "Node.js", "PostgreSQL"],
-    link: "#",
+    tags: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL"],
+    link: "https://meatng.com",
     github: "#",
   },
   {
@@ -16,7 +16,7 @@ const projects = [
       "A local vendor discovery app that helps users quickly find trusted nearby services, from grocery stores and salons to mechanics and restaurants.",
     image: "/projects/project2.png",
     tags: ["React Native", "Node.js", "REST API", "PostgreSQL"],
-    link: "#",
+    link: "https://vendorsan.com",
     github: "#",
   },
   {
@@ -25,7 +25,7 @@ const projects = [
       "A neighborhood community platform with secure authentication that connects residents, encourages local conversations, and keeps people informed about their community.",
     image: "/projects/project3.png",
     tags: ["React", "TypeScript", "Node.js", "MongoDB"],
-    link: "#",
+    link: "https://www.neighborlink.ng",
     github: "#",
   },
   {
@@ -34,7 +34,7 @@ const projects = [
       "A responsive e-commerce storefront for discovering and shopping luxury watches, complete with product search, model browsing, customer accounts, and a shopping cart.",
     image: "/projects/project4.png",
     tags: ["React", "JavaScript", "Node.js", "MongoDB"],
-    link: "#",
+    link: "https://watch-store-best.vercel.app",
     github: "#",
   },
 ];
@@ -81,39 +81,40 @@ export const Projects = () => {
                 />
                 <div
                   className="absolute inset-0 
-                bg-gradient-to-t from-card via-card/50
+                bg-linear-to-t from-card via-card/50
                  to-transparent opacity-60"
                 />
                 {/* Overlay Links */}
                 <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <a
                     href={project.link}
+                    target="_blank"
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
                     <ArrowUpRight className="w-5 h-5" />
                   </a>
-                  <a
+                  {/* <a
                     href={project.github}
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
                     <Github className="w-5 h-5" />
-                  </a>
+                  </a> */}
                 </div>
               </div>
 
               {/* Content */}
               <div className="p-6 space-y-4">
-                <div className="flex items-start justify-between">
+                <a target="_blank" href={project.link} className="flex items-start justify-between">
                   <h3 className="text-xl font-semibold group-hover:text-primary transition-colors">
                     {project.title}
                   </h3>
                   <ArrowUpRight
                     className="w-5 h-5 
                   text-muted-foreground group-hover:text-primary
-                   group-hover:translate-x-1 
-                   group-hover:-translate-y-1 transition-all"
+                    group-hover:translate-x-1 
+                    group-hover:-translate-y-1 transition-all"
                   />
-                </div>
+                </a>
                 <p className="text-muted-foreground text-sm">
                   {project.description}
                 </p>

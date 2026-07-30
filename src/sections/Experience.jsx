@@ -1,40 +1,22 @@
 const experiences = [
   {
-    period: "2022 — Present",
-    role: "Senior Full-Stack Engineer",
-    company: "Tech Innovators Inc.",
+    period: "2025 — 2026",
+    role: "Software Developer",
+    company: "Loxford Trading · Lagos, Nigeria",
     description:
-      "Leading end-to-end architecture for a suite of fintech products, from customer-facing interfaces to backend services. Improved performance, reduced bundle size by 40%, and mentored a team of 5 developers.",
-    technologies: ["React", "TypeScript", "Node.js", "GraphQL"],
-    current: true,
-  },
-  {
-    period: "2020 — 2022",
-    role: "Full-Stack Engineer",
-    company: "Digital Solutions Co.",
-    description:
-      "Built and maintained web applications and supporting APIs for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-    technologies: ["React", "Node.js", "PostgreSQL", "Jest"],
+      "Collaborated with cross-functional teams to deliver 10+ high-impact features, built and deployed cross-platform mobile applications, and ensured responsive, secure experiences across browsers and devices.",
+    technologies: ["React", "Next.js", "React Native", "Node.js", "TypeScript"],
     current: false,
   },
-  // {
-  //   period: "2019 — 2020",
-  //   role: "Junior Developer",
-  //   company: "StartUp Labs",
-  //   description:
-  //     "Contributed across the stack to take a SaaS platform from MVP to production, building user interfaces, API features, and cloud-based services.",
-  //   technologies: ["React", "Node.js", "MongoDB", "AWS"],
-  //   current: false,
-  // },
-  // {
-  //   period: "2018 — 2019",
-  //   role: "Freelance Developer",
-  //   company: "Self-Employed",
-  //   description:
-  //     "Delivered 15+ custom websites and applications for small businesses and startups, handling frontend, backend, databases, and deployment.",
-  //   technologies: ["JavaScript", "PHP", "WordPress", "MySQL"],
-  //   current: false,
-  // },
+  {
+    period: "2023 — 2025",
+    role: "Full-Stack Software Developer",
+    company: "Maxmark Agency · Lagos, Nigeria",
+    description:
+      "Developed and maintained scalable web and mobile projects with React, Next.js, React Native, and Node.js, improving application load times by 35% through code optimization and efficient API integrations.",
+    technologies: ["React", "Next.js", "React Native", "Node.js", "Express.js"],
+    current: false,
+  },
 ];
 
 export const Experience = () => {
@@ -70,8 +52,8 @@ export const Experience = () => {
             className="text-muted-foreground
            animate-fade-in animation-delay-200"
           >
-            A timeline of my growth into a full-stack engineer delivering
-            frontend, backend, web, and mobile solutions at scale.
+            My professional experience building and shipping responsive web,
+            backend, and cross-platform mobile products.
           </p>
         </div>
 
