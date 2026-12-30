@@ -10,15 +10,15 @@ const projects = [
     link: "https://meatng.com",
     github: "#",
   },
-  {
-    title: "VendorSan",
-    description:
-      "A local vendor discovery app that helps users quickly find trusted nearby services, from grocery stores and salons to mechanics and restaurants.",
-    image: "/projects/project2.png",
-    tags: ["React Native", "Node.js", "REST API", "PostgreSQL"],
-    link: "https://vendorsan.com",
-    github: "#",
-  },
+  // {
+  //   title: "VendorSan",
+  //   description:
+  //     "A local vendor discovery app that helps users quickly find trusted nearby services, from grocery stores and salons to mechanics and restaurants.",
+  //   image: "/projects/project2.png",
+  //   tags: ["React Native", "Node.js", "REST API", "PostgreSQL"],
+  //   link: "https://vendorsan.com",
+  //   github: "#",
+  // },
   {
     title: "NeighborLink",
     description:
